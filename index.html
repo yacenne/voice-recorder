@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Recorder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎙️ Voice Recorder</h1>
+        <p>Record your voice and send it to Python backend</p>
+    </header>
+
+    <main>
+        <div class="recorder-container">
+            <div class="status">
+                <p id="status-text">Ready to record</p>
+            </div>
+
+            <div class="controls">
+                <button id="start-btn" class="btn btn-start">Start Recording</button>
+                <button id="stop-btn" class="btn btn-stop" disabled>Stop Recording</button>
+            </div>
+
+            <div class="audio-info">
+                <p>Duration: <span id="duration">0:00</span></p>
+                <p>Status: <span id="recording-status">Not Recording</span></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="first.js"></script>
+</body>
+</html>
